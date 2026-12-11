@@ -39,7 +39,7 @@ code: PAu
 
 
 
-### TEST PSSSB 
+### TEST Punjabi
 name: PSSSB Clerk(English)
 language: English
 mode: chunk
@@ -49,7 +49,7 @@ accuracy: 92
 code: English
 
 
-### TEST PSSSB 
+### TEST Punjabi 
 name: PSSSB Clerk(Punjabi)
 language: Punjabi
 mode: chunk
