@@ -40,7 +40,7 @@ code: PAu
 
 
 ### TEST PSSSB 
-name: PSSSB Clerk
+name: PSSSB Clerk(English)
 language: English
 mode: chunk
 minutes: 10
@@ -50,7 +50,7 @@ code: English
 
 
 ### TEST PSSSB 
-name: PSSSB Clerk
+name: PSSSB Clerk(Punjabi)
 language: Punjabi
 mode: chunk
 minutes: 10
