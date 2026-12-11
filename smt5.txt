@@ -39,7 +39,7 @@ code: PAu
 
 
 
-### TEST Punjabi
+### TEST English
 name: PSSSB Clerk(English)
 language: English
 mode: chunk
@@ -609,12 +609,7 @@ The environment is the common inheritance of all living beings, and its protecti
 
 ### English @PSSSB @English
 ---
-A civil suit begins with the presentation of a plaint before the court that has the power to hear the matter. The plaint must contain the name of the court, the names and addresses of the parties, the facts that give rise to the claim, the relief that is asked for, and the value of the subject matter for the purpose of court fee and jurisdiction. It must be signed and verified by the plaintiff. After the plaint is accepted, the court issues a summons to the defendant, directing him to appear on a fixed date and to file a written statement within thirty days. If he fails to do so without good reason, the court may proceed against him in his absence and may pass an order in favour of the plaintiff.On the next stage, the court frames the issues that arise between the parties. Both sides then produce their documents and list their witnesses. Evidence is recorded, and each witness may be cross-examined by the opposite party. After this, the advocates present their final arguments.
-
-When the arguments are over, the court pronounces its judgment in open court. A decree is then drawn up in accordance with the judgment. The party who is not satisfied with the result may file an appeal before the higher court within the time allowed by law, along with a certified copy of the decree.
-
-Before filing a suit, a person should consider whether the matter can be settled without going to court. In certain cases, a notice must first be served upon the other side, giving a reasonable time to put right the wrong that has been done. Many disputes end at this stage through talks between the parties or through the help of a mediator. A suit should be filed only when all other efforts have failed.
-
+A civil suit begins with the presentation of a plaint before the court that has the power to hear the matter. The plaint must contain the name of the court, the names and addresses of the parties, the facts that give rise to the claim, the relief that is asked for, and the value of the subject matter for the purpose of court fee and jurisdiction. It must be signed and verified by the plaintiff. After the plaint is accepted, the court issues a summons to the defendant, directing him to appear on a fixed date and to file a written statement within thirty days. If he fails to do so without good reason, the court may proceed against him in his absence and may pass an order in favour of the plaintiff.On the next stage, the court frames the issues that arise between the parties. Both sides then produce their documents and list their witnesses. Evidence is recorded, and each witness may be cross-examined by the opposite party. After this, the advocates present their final arguments. When the arguments are over, the court pronounces its judgment in open court. A decree is then drawn up in accordance with the judgment. The party who is not satisfied with the result may file an appeal before the higher court within the time allowed by law, along with a certified copy of the decree. Before filing a suit, a person should consider whether the matter can be settled without going to court. In certain cases, a notice must first be served upon the other side, giving a reasonable time to put right the wrong that has been done. Many disputes end at this stage through talks between the parties or through the help of a mediator. A suit should be filed only when all other efforts have failed.
 The law also fixes a time limit within which a suit must be brought. If the period of limitation expires, the claim may be barred, even though the plaintiff has a good case on the merits. Interim orders, such as a temporary injunction or the appointment of a receiver, may be asked for by a separate application when the property or the rights of a party are in danger of being lost. Throughout the case, the parties must obey the directions of the court and must attend on the dates fixed.
 ---
 
@@ -624,15 +619,9 @@ The law also fixes a time limit within which a suit must be brought. If the peri
 ### English @PSSSB @English
 ---
 Time is the one resource that cannot be bought, stored or recovered once it is lost. A person who values time is respected by others, because he shows that he values their time as well. In an office, even a small delay by one person can hold up the work of several others and can cause great inconvenience to the public.
-
 Punctuality is not merely a matter of reaching the workplace at the right hour. It also means finishing a task within the period given for it, replying to letters without delay, and keeping every appointment. Habits of this kind are formed in youth and remain with a person throughout life.
-
 Many successful persons have said that their achievements owe a great deal to the careful use of each day. They made a plan in the morning, set aside the most important work for the best part of the day, and did not leave for tomorrow what could be done today. Such discipline is available to everyone, whatever his position.
-
-In government service, delay in the disposal of files is often described as a form of denial of justice to the citizen who is waiting for a decision. An employee who is regular and prompt does a real service to the people. Good habits learnt today will serve a person well in every field of life.
-
-A student who reaches school ahead of time finds his mind calm and ready to learn, while the one who arrives late is hurried and anxious for the whole day. The same is true of a clerk who comes to office a few minutes early. He can arrange his table, read the instructions of his officer and plan the work of the day without any rush. Such small habits make a large difference over the years.
-
+In government service, delay in the disposal of files is often described as a form of denial of justice to the citizen who is waiting for a decision. An employee who is regular and prompt does a real service to the people. Good habits learnt today will serve a person well in every field of life. A student who reaches school ahead of time finds his mind calm and ready to learn, while the one who arrives late is hurried and anxious for the whole day. The same is true of a clerk who comes to office a few minutes early. He can arrange his table, read the instructions of his officer and plan the work of the day without any rush. Such small habits make a large difference over the years.
 Delay often begins with small excuses, such as waking late, waiting for a friend, or putting off a letter that can be written in five minutes. If these excuses are allowed to grow, they become a habit that is hard to break. A simple remedy is to keep a diary, to note down every task along with the date by which it must be done, and to check the list at the end of each day. A person who follows this method seldom misses a date.
 ---
 
