@@ -39,6 +39,27 @@ code: PAu
 
 
 
+### TEST PSSSB 
+name: PSSSB Clerk
+language: English
+mode: chunk
+minutes: 10
+wpm: 30
+accuracy: 92
+code: English
+
+
+### TEST PSSSB 
+name: PSSSB Clerk
+language: Punjabi
+mode: chunk
+minutes: 10
+wpm: 30
+accuracy: 92
+code: Punjabi
+
+
+
 
 ### Demo Chunk English
 ---
