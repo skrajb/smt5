@@ -19,14 +19,11 @@ Lines that do not look like "key: value" are ignored, so you can write notes any
 
 show: always
 
-### Special offer
-image: add6.jpg
+
 
 ### Special offer
 image: add2.jpg
 
-### Special offer
-image: add3.jpg
 
 ### Special offer
 image: add4.jpg
@@ -37,13 +34,10 @@ image: add4.jpg
 image: add5.jpg
 
 
-### Special offer
-image: add6.jpg
 
 
-### Special offer
-image: add7.jpg
 
-### Special offer
-image: add8.jpg
+
+
+
 
