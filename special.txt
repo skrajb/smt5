@@ -1,0 +1,35 @@
+# Smartech Typing Tutor - Special Typing Test (special.txt)
+# Upload this file to GitHub NEXT TO your exercises file (same folder as smt5.txt).
+# Lines starting with # are notes and are ignored. Edit the file on GitHub and commit - no new installer is needed.
+#
+# THE SWITCH:   show: yes  = the Special Test page is open (a banner appears on every Dashboard)
+#               show: no   = closed. A missing "show:" line or a missing file also means closed.
+# While it is closed no exercise text is kept on the students' computers.
+
+show: no
+title: Special Typing Test
+description: A special typing test in English and Punjabi. Choose Chunk Based or Words Based, then your language.
+minutes: 10
+wpm: 30
+accuracy: 90
+forms: chunk, words
+
+# Optional: a different rule for one language (same names as in the exercises file)
+# punjabi-wpm: 25
+# punjabi-accuracy: 85
+# punjabi-minutes: 15
+# Optional: one line shown under the cards
+# note: Bring your own headphones. Do not close the window during the test.
+
+### English
+---
+The High Court is the highest Judicial Authority in a State and plays a vital role in upholding the rule of law. It hears appeals from subordinate courts, examines the legality of orders passed by public AUTHORITIES, and protects the fundamental rights of citizens. Every petition filed before the Court must be properly drafted, signed by the counsel, and accompanied by the necessary documents. The Registry Scrutinizes each case to ensure that court fees have been paid and that the relevant #rules of procedure have been followed. If any defect is found, the petitioner is given an opportunity to remove the objection within a reasonable time. Once a case is listed for hearing, the parties are expected to appear through their [advocates]. The Bench may call for a reply from the respondents, issue notice, or grant interim relief where circumstances so demand. The order passed by the Court is then uploaded and made available to the public, so that transparency is maintained at every stage. The staff of the Court is responsible for maintaining records with great care. Files must be arranged in order, entries must be accurate, and confidential papers must never be disclosed to any unauthorised person. A single ERROR in typing a name, a date, or a section of law may cause serious inconvenience to the litigants and delay the delivery of justice. Therefore, a typist-working in the Court must possess not only speed but also accuracy and patience. He should be familiar with common legal terms such as Petition, Affidavit, Injunction, Judgment, Decree, Appeal and Revision. Regular practice improves both speed and confidence and helps a candidate to avoid mistakes under pressure. (Discipline and punctuality) are equally important in public service. An employee should reach the office on time, treat visitors with courtesy, and complete the assigned work within the given period. Every task, however small, deserves full attention. Honesty and dedication earn the respect of colleagues and strengthen the trust of the public in the institution. In conclusion, the courts exist to serve the people, and every member of the staff contributes to this noble purpose. By working sincerely, keeping records neat, and typing every document correctly, an employee helps the judicial system to function smoothly and fairly.
+
+
+---
+
+### Punjabi
+---
+
+ਅੱਜ ਦੇ ਆਧੁਨਿਕ ਯੁੱਗ ਵਿੱਚ ਊਰਜਾ ਮਨੁੱਖੀ ਜੀਵਨ, ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਅਤੇ ਆਰਥਿਕ ਤਰੱਕੀ ਦਾ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਆਧਾਰ ਬਣ ਚੁੱਕੀ ਹੈ। ਆਵਾਜਾਈ ਦੇ ਸਾਧਨਾਂ,(ਖੇਤੀਬਾੜੀ ਮਸ਼ੀਨਰੀ), ਕਾਰਖਾਨਿਆਂ ਅਤੇ ਵਪਾਰਕ ਸੰਸਥਾਵਾਂ ਨੂੰ ਚਲਾਉਣ ਲਈ ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਬਾਲਣ ਦੀ ਲੋੜ ਪੈਂਦੀ ਹੈ। ਲੰਬੇ ਸਮੇਂ ਤੋਂ ਪੈਟਰੋਲ ਅਤੇ ਡੀਜ਼ਲ ਵਰਗੇ ਰਵਾਇਤੀ ਬਾਲਣਾਂ ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ, ਪਰ ਇਨ੍ਹਾਂ ਦੀ ਲਗਾਤਾਰ: ਵਧਦੀ ਖਪਤ ਕਾਰਨ ਵਾਤਾਵਰਣ ਪ੍ਰਦੂਸ਼ਣ ਅਤੇ ਕੁਦਰਤੀ ਸਰੋਤਾਂ ਦੀ ਘਾਟ ਵਰਗੀਆਂ ਸਮੱਸਿਆਵਾਂ ਪੈਦਾ ਹੋ ਰਹੀਆਂ ਹਨ। ਇਸ ਸਥਿਤੀ ਵਿੱਚ ਈਥਾਨੋਲ ਮਿਸ਼ਰਣ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਵਿਕਲਪ ਵਜੋਂ ਉਭਰਿਆ ਹੈ, ਜੋ ਦੇਸ਼ ਨੂੰ ਊਰਜਾ ਦੇ ਖੇਤਰ ਵਿੱਚ ਆਤਮਨਿਰਭਰ ਬਣਾਉਣ ਅਤੇ ਵਾਤਾਵਰਣ ਦੀ ਸੁਰੱਖਿਆ ਕਰਨ ਵਿੱਚ ਸਹਾਇਤਾ ਕਰ ਸਕਦਾ ਹੈ। ਈਥਾਨੋਲ ਇੱਕ ਕਿਸਮ ਦਾ ਜੈਵਿਕ ਬਾਲਣ ਹੈ, ਜਿਸ ਨੂੰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਗੰਨੇ, ਮੱਕੀ, ਖਰਾਬ ਅਨਾਜ ਅਤੇ ਹੋਰ ਖੇਤੀਬਾੜੀ ਉਤਪਾਦਾਂ ਤੋਂ ਤਿਆਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਜਦੋਂ ਈਥਾਨੋਲ ਨੂੰ ਇੱਕ ਨਿਰਧਾਰਤ ਅਨੁਪਾਤ ਵਿੱਚ ਪੈਟਰੋਲ ਨਾਲ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਸ ਨੂੰ ਈਥਾਨੋਲ/ਮਿਸ਼ਰਤ ਪੈਟਰੋਲ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਇਸ ਪ੍ਰਕਿਰਿਆ ਦਾ ਮੁੱਖ ਉਦੇਸ਼ ਰਵਾਇਤੀ ਪੈਟਰੋਲੀਅਮ ਬਾਲਣ ਉੱਤੇ ਨਿਰਭਰਤਾ ਘਟਾਉਣਾ ਅਤੇ ਨਵਿਆਉਣਯੋਗ ਊਰਜਾ ਸਰੋਤਾਂ ਦੀ ਵਰਤੋਂ ਨੂੰ ਉਤਸ਼ਾਹਿਤ ਕਰਨਾ ਹੈ। ਈਥਾਨੋਲ ਦੀ ਵਰਤੋਂ ਨਾਲ ਕੁਝ ਪ੍ਰਦੂਸ਼ਕ ਤੱਤਾਂ ਦੇ ਨਿਕਾਸ ਵਿੱਚ ਕਮੀ ਆ ਸਕਦੀ ਹੈ ਅਤੇ ਬਾਲਣ ਦੀ ਗੁਣਵੱਤਾ ਵਿੱਚ ਵੀ ਸੁਧਾਰ ਹੋ ਸਕਦਾ ਹੈ। ਭਾਰਤ ਸਰਕਾਰ ਵੱਲੋਂ ਈਥਾਨੋਲ ਮਿਸ਼ਰਣ ਨੂੰ ਉਤਸ਼ਾਹਿਤ ਕਰਨ ਲਈ ਕਈ ਮਹੱਤਵਪੂਰਨ ਕਦਮ ਚੁੱਕੇ ਗਏ ਹਨ। ਇਸ ਯੋਜਨਾ ਦਾ ਇੱਕ ਮੁੱਖ ਉਦੇਸ਼-ਵਿਦੇਸ਼ਾਂ ਤੋਂ ਕੱਚੇ ਤੇਲ ਦੀ ਦਰਾਮਦ ਉੱਤੇ ਨਿਰਭਰਤਾ ਘਟਾਉਣਾ ਹੈ। ਜਦੋਂ ਦੇਸ਼ ਵਿੱਚ ਹੀ ਬਾਲਣ ਤਿਆਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਦੀ ਬਚਤ ਹੁੰਦੀ ਹੈ ਅਤੇ ਘਰੇਲੂ ਉਦਯੋਗਾਂ ਨੂੰ ਵਿਕਾਸ ਦੇ ਨਵੇਂ ਮੌਕੇ ਮਿਲਦੇ ਹਨ। ਇਸ ਨਾਲ ਦੇਸ਼ ਦੀ ਆਰਥਿਕ ਸਥਿਤੀ ਮਜ਼ਬੂਤ ਹੋ ਸਕਦੀ ਹੈ ਅਤੇ ਊਰਜਾ ਸੁਰੱਖਿਆ ਨੂੰ ਵੀ ਵਧਾਇਆ ਜਾ ਸਕਦਾ ਹੈ। (ਈਥਾਨੋਲ ਉਤਪਾਦਨ ਨਾਲ ਕਿਸਾਨਾਂ ਨੂੰ ਵੀ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਲਾਭ ਮਿਲ ਸਕਦੇ ਹਨ) ਗੰਨਾ ਅਤੇ ਹੋਰ ਖੇਤੀਬਾੜੀ ਫਸਲਾਂ ਦੀ ਮੰਗ ਵਧਣ ਨਾਲ ਕਿਸਾਨਾਂ ਲਈ ਵਾਧੂ ਆਮਦਨ ਦੇ ਮੌਕੇ ਪੈਦਾ ਹੁੰਦੇ ਹਨ। ਖੰਡ ਮਿੱਲਾਂ ਅਤੇ ਉਦਯੋਗਿਕ ਇਕਾਈਆਂ ਨੂੰ ਵੀ ਆਪਣੇ ਉਤਪਾਦਾਂ ਦੀ ਵਰਤੋਂ ਦੇ ਨਵੇਂ ਰਸਤੇ ਮਿਲਦੇ ਹਨ। ਇਸ ਤੋਂ ਇਲਾਵਾ, ਈਥਾਨੋਲ ਤਿਆਰ ਕਰਨ ਵਾਲੇ ਕਾਰਖਾਨਿਆਂ ਵਿੱਚ ਤਕਨੀਕੀ ਮਾਹਿਰਾਂ, ਮਸ਼ੀਨ ਚਾਲਕਾਂ, ਪ੍ਰਬੰਧਕਾਂ ਅਤੇ ਮਜ਼ਦੂਰਾਂ ਲਈ ਰੁਜ਼ਗਾਰ ਦੇ ਮੌਕੇ ਪੈਦਾ ਹੁੰਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਖੇਤੀਬਾੜੀ ਅਤੇ ਉਦਯੋਗਿਕ ਖੇਤਰ ਇੱਕ ਦੂਜੇ ਦੇ ਵਿਕਾਸ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਯੋਗਦਾਨ ਪਾ ਸਕਦੇ ਹਨ। ਹਾਲਾਂਕਿ, ਈਥਾਨੋਲ ਉਤਪਾਦਨ ਦੇ ਨਾਲ ਕੁਝ ਚੁਣੌਤੀਆਂ ਵੀ ਜੁੜੀਆਂ ਹੋਈਆਂ ਹਨ। ਗੰਨੇ ਵਰਗੀਆਂ ਫਸਲਾਂ ਦੀ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਖੇਤੀ ਕਰਨ ਲਈ ਕਾਫ਼ੀ ਪਾਣੀ ਦੀ ਲੋੜ ਪੈਂਦੀ ਹੈ। ਜੇਕਰ ਕੁਦਰਤੀ ਸਰੋਤਾਂ ਦੀ ਵਰਤੋਂ ਬਿਨਾਂ ਯੋਜਨਾਬੰਦੀ ਦੇ ਕੀਤੀ ਜਾਵੇ, ਤਾਂ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਘਟ ਸਕਦਾ ਹੈ ਅਤੇ ਖੁਰਾਕੀ ਫਸਲਾਂ ਦੀ ਉਪਲਬਧਤਾ ਉੱਤੇ ਵੀ ਅਸਰ ਪੈ ਸਕਦਾ ਹੈ। 
+---
