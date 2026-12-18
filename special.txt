@@ -11,7 +11,7 @@ title: Special Typing Test
 description: A special typing test in English and Punjabi. Choose Chunk Based or Words Based, then your language.
 minutes: 10
 wpm: 30
-accuracy: 90
+accuracy: 92
 forms: chunk, words
 
 # Optional: a different rule for one language (same names as in the exercises file)
