@@ -22,6 +22,46 @@ phone:
 form: https://docs.google.com/forms/d/e/1FAIpQLSfCzPcUgy6hDPIqdE82Bn4U5UvS6H6VHehAO5bO7p_3aiFsCA/viewform?usp=header
 form-whatsapp: 919530994404
 
+### English + Punjabi + Hindi Typing Courses
+code: ENG
+buy: 1100      
+renew: 400
+validity: 90 Days
+note:  + English Typing Tuto
+
+
+### English Typing Course
+code: ENG
+buy: 400      
+renew: 200
+validity: 90 Days
+note:  + English Typing Tutor 
+
+
+### Punjabi Typing Course
+code: PBI
+buy: 400      
+renew: 200
+validity: 90 Days
+note:  + Punjabi Typing Tutor 
+
+
+### Hindi Typing Course
+code: HIN
+buy: 400      
+renew: 200
+validity: 90 Days
+note:  + Hindi Typing Tutor 
+
+### English & Punjabi (PSSSB)
+code: ENG
+buy: 800      
+renew: 400
+validity: 90 Days
+note:  + English and Punjabi Typing Tutor  
+
+
+
 ### Punjab Haryana High Court 
 code: ENG
 buy: 500
