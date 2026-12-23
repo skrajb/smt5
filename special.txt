@@ -5,7 +5,7 @@
 # THE SWITCH:   show: yes  = the Special Test page is open (a banner appears on every Dashboard)
 #               show: no   = closed. A missing "show:" line or a missing file also means closed.
 # While it is closed no exercise text is kept on the students' computers.
-show: yes
+show: no
 title: Special Typing Test
 description: A special typing test in English and Punjabi. Choose Chunk Based or Words Based, then your language.
 minutes: 10
