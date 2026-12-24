@@ -18,6 +18,16 @@ minutes: 10
 words: 300
 code: PHHC
 
+
+### TEST PHHCS
+name: Punjab & Haryana High Court
+language: English
+mode: paragraph
+minutes: 10
+words: 300
+code: PHHCS
+
+
 ### TEST CHSL 
 name: SSC CHSL/CGL
 language: English, Hindi 
@@ -93,6 +103,91 @@ Technology has become an important part of our daily life. Computers, smartphone
 ---
 आज के आधुनिक युग में प्रौद्योगिकी हमारे जीवन का एक महत्वपूर्ण हिस्सा बन गई है। कंप्यूटर, स्मार्टफोन और इंटरनेट ने हमारे काम करने, सीखने और बातचीत करने के तरीकों को पूरी तरह बदल दिया है। तकनीक की सहायता से विद्यार्थी घर बैठे ऑनलाइन शिक्षा प्राप्त कर सकते हैं और नई जानकारियाँ सीख सकते हैं। 
 ---
+
+
+
+### English @PHHCS
+----
+
+Good Habits are the key to a Happy and Successful Life. They help us become better people and achieve our goals in a smooth and disciplined way. A Habit is something we do regularly, often without thinking. When habits are good, they help us grow. When they are bad, they hold us back. That is why it is important to learn and practice good habits from a young age. One of the most important good habits is PUNCTUALITY. Being on time shows that we are serious, responsible, and respectful of others. Whether it is going to school, attending a meeting, or catching a bus, being punctual helps us make the most of our time. Time is precious, and when we manage it well, we can do many things in a day. People who are always late often miss opportunities and make a poor impression. Discipline means doing what is right even when we don't feel like it. It helps us stay focused and follow rules. A disciplined person does not give up easily and keeps trying until they succeed. In school, discipline helps students complete their homework, follow instructions, and behave well. At work, it helps employees meet deadlines and stay productive. Discipline is the bridge between Goals and Achievements. Keeping Ourselves and our surroundings clean keeps us Healthy and Happy. We should take a bath every day, Wear Clean Clothes, and keep our homes and CLASSROOMS neat. Washing our hands before eating and brushing our teeth twice a day are simple habits that protect us from diseases. A Clean environment is not only safe but also pleasant to live in. Kindness and honesty are good habits that make the world a better place. Being kind means treating others with care and respect. A kind word or action can brighten someone’s day and create strong friendships. These qualities make our character strong and help us live with peace of mind.
+
+---
+
+### English @PHHCS
+----
+
+
+Life is the most precious gift we have. It is the Journey, we all go through from birth to death, filled with experiences, lessons, emotions, and memories. Everyone's life is different, but we all have something in common the desire to live happily, find purpose, and make the most of our time on earth. Life is not just about growing up, going to school, working, and growing old. It is about discovering who we are, understanding our STRENGTHS and weaknesses, learning from our mistakes, and building meaningful relationships. Life gives us chances every day to improve ourselves, help others, and enjoy the beauty around us. From the moment we are born, we begin to learn. As children, we learn how to walk, talk, and interact with the world. Our family teaches us love, kindness, and discipline. As we grow, we go to school, meet friends, and discover our interests. School plays a big role in our lives, teaching us not just ACADEMIC Knowledge, but also how to work with others, manage time, and deal with challenges. Friends we make during this time often stay with us for life and help us understand the value of trust and support. Life teaches us many lessons outside of books. We learn to deal with failures, disappointments, and Setbacks. Not everything in life goes as planned, and that is okay. Failure is not the end but a step toward Success. Every time we fall, we have a chance to rise again, stronger and wiser. These Experiences make us mature and teach us to stay strong in difficult times. They also help us understand that problems are a part of life, and how we face them defines who we are. One of the most important things in life is relationships. Our family, friends, teachers, and even strangers we meet all play a role in our Journey. Life becomes meaningful when we share it with others.
+
+---
+
+### English @PHHCS
+----
+
+
+Honesty is another powerful habit. Being honest means always telling the truth and being fair in our actions. An honest person is trusted by others and has a clean conscience. Honesty builds strong relationships and earns respect from friends, teachers, and family members. When we lie or cheat, we may get something for a @ short time, but we lose respect and trust, which are more valuable. Kindness is a habit that makes the world a better place. When we are kind to others, we spread happiness and create a positive environment. Even small acts of kindness like helping a Classmate; sharing food, or saying kind words can make someone's day. Kindness is free, but it brings great value. When we are kind, we make more friends and feel good about ourselves. Another good habit is reading books. Reading helps us gain Knowledge, learn new ideas, and improve our VOCABULARY. Books open our minds and let us experience things beyond our everyday life. Reading also improves our focus, memory, and creativity. Students who read regularly do better in their studies because they can understand subjects more easily. Reading also makes us better speakers and writers. Respecting elders and teachers is also a habit that helps us grow. Elders have more experience, and their advice can guide us in the right direction. Teachers work hard to help us learn, and we should always listen to them with attention and respect. Using polite words like "please," "thank you," and "sorry" also shows that we have good manners. These small words can solve big problems and help maintain peace. Another very useful habit is saving money. We should learn to save from a young age. Saving money helps us in emergencies and allows us to buy things we need later. This habit teaches self-control and responsibility. Even adults benefit from saving, as it helps them manage their finances and plan for the future.
+
+---
+
+### English @PHHCS
+----
+
+
+According to an estimate approximately eight million Indians are living in countries of the world. Although America, France, England, Australia are their favourite countries, and middle-east and south-east Asia are their other favourite regions, the persons of Indian origin are scattered in all parts of the world. They are in several countries of Africa, the Scandinavian countries, Benelux countries, and the Caribbean island countries. In some countries they have mixed with the locals in such a way that at times it is difficult to differentiate them. In some nations, they have been living now for the last 2-3 generations assimilating local culture, language, habits and customs. Most of the Indians who are either working abroad or have permanently settled abroad have kept their roots intact. They are highly patriotic and love India as much as the resident Indians do. A vast majority of the people who have gone abroad from various parts of India have left their parents and other close relatives like brothers, sisters, uncles, aunts, grandparents, etc. at their native place. Such Diasporas have properties and other assets in India and keep on sending money to their parents/ relatives regularly. They have opened various kinds of Non- Resident Accounts in different banks. Many well-off Non-Residents are participating in the private business ventures directly and indirectly. The current boom in India's share market, to some extent is due to the bulk share purchase of various listed companies by the NRIs. Some listed public sector enterprises are also favourite of these investors. It is also said that many NRIs are buying residential and commercial properties in India. The diaspora is particularly interested in buying offices, chambers and shops in multiplexes in metropolitan cities, state capitals, district centres and other major cities in India. India at present is at the threshold of becoming a developed country. With the increase in population the demand for goods and services is increasing every year.
+
+---
+
+### English @PHHCS
+----
+
+
+Technology has become an integral part of our daily lives, transforming how we live, work, and interact with the world around us. From the invention of the wheel to the development of the internet, technological advancements have continuously shaped human civilization. In the modern era, technology influences nearly every aspect of society, bringing about significant changes in communication, education, healthcare, economy, and the environment. While technology offers numerous benefits, it also presents challenges that need careful consideration. One of the most profound impacts of technology is on communication. The advent of the internet and mobile phones has made it possible to connect with anyone, anywhere, at any time. Social media platforms like Facebook, Twitter, and Instagram allow people to share their lives, ideas, and opinions with a global audience. Video conferencing tools such as Zoom and Skype have made remote work and virtual meetings commonplace, breaking down geographical barriers. This instant connectivity has fostered a more interconnected world, enabling collaboration and the exchange of information across borders. Since the beginning of time technology has helped us out as a human race. From the invention of the wheel to the Internet, technology has been a great factor on the way our civilization has grown. With more and more technological advances just around the corner, our civilization will continue to grow faster and faster than ever before. Computers make life easier for people everyday. They help us to do tasks quicker and communicate with friends and family with the click on a button. Computers play a significant role in the school system as well. They help students to learn more efficiently and help them do their work. School computers also offer programs which can help anyone learn. Computers also develop social skills. Computers offer the Internet which helps student's research information for projects they may have. It is obvious that there is a demand for technological instruction in high school and college.
+
+---
+
+### English @PHHCS
+----
+
+
+The game of Cricket is played between two teams, each consisting of Eleven players, and it requires a combination of physical fitness, mental strength, strategy, teamwork, and discipline, making it both challenging and exciting. Cricket originated in England and gradually spread to different parts of the World through trade and colonization, eventually becoming a global Sport with millions of fans and followers. One of the most fascinating aspects of cricket is its variety of formats, such as Test cricket, One Day Internationals, and Twenty-20, each offering a different pace and style of play. Cricket develops important life skills such as leadership, cooperation, and decision-making, as players must work together, trust each other, and adapt strategies according to match situations. The Game also demands high levels of physical fitness, including stamina, agility, hand-eye coordination, and reflexes, as batsmen need quick reactions to face fast bowlers, while fielders must run, dive, and throw accurately to save runs or take catches. For many young people, Cricket serves as a source of Inspiration and Ambition, as legendary players like Sachin Tendulkar, MS Dhoni, Virat Kohli, and other International Stars motivate aspiring Cricketers to dream big and work hard to achieve success. At the social level, cricket acts as a unifying force, bringing people together during major tournaments like the Cricket World Cup or International series, when families, friends, and even strangers gather to watch matches, celebrate victories, and share emotions. We can start with small steps. It helps us stay focused and follow rules. It teaches us patience and planning. This habit teaches self-control and responsibility. Teamwork matters. Practice helps every player. For example, Test Cricket tests patience, technique, and endurance over five days. T-20 Cricket is fast and thrilling. It attracts younger audiences with its quick results and entertainment value. A captain must decide when to change bowlers. He must set field positions with care. Every player has an important role to play.
+
+---
+
+### English @PHHCS
+----
+
+
+Summer vacation is a season of warmth, freedom, and joyful exploration, a long-awaited Stretch of time when the routine of School life pauses and a World of possibilities opens before Students, families, and communities. As soon as the final school bell rings and the holidays officially begin, there is a sense of excitement in the air, a feeling that each day holds new adventures and opportunities to create memories that last a lifetime. Many people use summer vacation to travel; exploring new cities, relaxing by the beach, visiting the mountains, or discovering local historical sites that offer glimpses into different cultures and stories. Road trips become journeys filled with music, snacks, Scenic views, and unexpected stops that turn into unforgettable moments. Families reunite, cousins bond: and grandparents share stories that deepen the connection between generations. Summer is a perfect time to stay home and enjoy life at a gentler pace reading books that have been waiting on shelves, drawing, painting, gardening, cooking new recipes, or simply lying under the shade of a tree listening to the soft rustle of leaves. Children often spend their days playing outdoor games like [Badminton] cricket, football, hide-and-seek, or cycling through sunlit streets with friends, discovering the world through their own joyful energy. Summer camps also become a special part of the season, offering opportunities to learn new skills like Swimming, Dancing, Singing, Coding, Art, or Drama, while building confidence and friendships that feel pure and lasting. It is a happy time. Children love it. Everyone feels fresh. We learn many things. Friends meet again. Parents also relax. Life feels simple and calm. The beauty of summer vacation lies in its ability to slow down time while expanding experiences. Mornings are no longer rushed. Evenings become a time for conversations, laughter, and peaceful reflection. Students can read good books. They can help their parents at home. It is a season that everyone remembers with joy.
+
+---
+
+### English @PHHCS
+----
+
+
+Typing is not just a mechanical skill but a habit that grows stronger with regular effort and discipline. When a person starts practicing typing daily, the fingers slowly learn the position of keys and the mind begins to coordinate with speed and accuracy. In the beginning, mistakes are common and speed remains slow, but this phase is important because it builds the foundation for improvement. Daily typing practice improves focus, reduces hesitation and increases confidence while working on a computer. Many students give up early because they expect quick results, but typing is a skill that rewards patience and consistency. Even fifteen to twenty minutes of focused practice every day can create visible improvement within a few weeks. Proper posture, correct finger placement and calm breathing also play an important role in increasing typing efficiency. When learners practice without looking at the keyboard, their muscle memory becomes stronger and typing becomes smoother. Over time, accuracy increases naturally and speed follows without pressure. Typing regularly also helps in reducing spelling mistakes and improves language understanding. For students preparing for competitive exams or office jobs typing practice is not an option but a necessity. A calm mindset, daily effort and self-discipline are the real keys to mastering typing. Those who remain consistent eventually gain confidence and perform well in exams as well as professional environments. In today's World! wise use of technology is a very important habit. Mobile phones, Computers, and the Internet are very helpful tools, but if we use them too much, they can become harmful. Spending too much time on screens can hurt our eyes, reduce our focus, and take away time from other important activities. We should use technology for learning, connecting with others, and doing work, but not for wasting time. Setting time limits for games and social media is a good habit to follow. It is a habit that leads to inner peace and better decision-making.
+
+---
+
+### English @PHHCS
+----
+
+
+The Water, previously restrained by the dam, will immediately follow gravity's path to lower ground, submerging, damaging, or sweeping away anything in its path. Dams can be weakened to the point of failure, or toppled entirely, by an earthquake. Earthquakes along the ocean floor can cause tsunamis, giant tidal waves bringing immense destruction to coastal areas they hit. A similar phenomenon, called a seiche, can occur on lakes. Although! SEICHES are usually smaller than tsunamis, they are still capable of destroying lakefront property if the earthquake has sufficient force. Fires Earthquakes can also cause fires by pulling down power lines, ripping apart gas pipes, or toppling wood burning stoves or fireplaces. The most obvious danger brought by earthquakes is shaking ground. Depending on its intensity, this motion itself can damage or destroy building materials, which get stretched and bent beyond their tolerances. The ground's movement can take the form of waves running along the surface of the ground. As the wave runs under a building, the structure can lean, potentially tipping over. Then, when the shaking stops, the ground often settles to a different level compared to where it was previously, causing buildings, roads, and other structures to become unstable, topple, or break apart. <LIQUEFACTION> is particularly common in places with sandy soil and groundwater at shallow depths in the soil. Displacement along Fault Lines When an area containing a fault line gets hit by an earthquake, the land can break into new masses, separated by the fault line. Structures that were built across the fault will then be cleaved apart. If a road, for example, happens to cross the fault line, it can be sliced apart at the fault, with the two new pieces separated by a chasm or even pushed past each other, depending on the movement of the earth's plates. As the soil firms, the building will stop settling and come to rest in its altered position.
+
+---
+
+### English @PHHCS
+----
+
+
+There was a young girl named Anika who lived in a small town, dreaming of becoming a scientist despite having limited resources and support. Her family struggled financially and many people in her community believed that higher education for girls was unnecessary. Anika was determined to change her story every day after school she would study under the dim light of a kerosene lamp borrowing books from neighbors and using whatever scraps of paper she could find for notes often she felt exhausted and frustrated especially when experiments failed or when she struggled to understand complex concepts. Many times she was tempted to give up and follow a simpler path that promised immediate comfort but her dream was stronger than her fear. Anika's dedication was quiet but consistent she would wake up early revise her lessons and practice experiments repeatedly learning from each failure rather than seeing it as a defeat. She sought advice from teachers asked questions without hesitation and slowly built her knowledge and confidence. Over time her efforts began to pay off. She started winning small science competitions in her town gaining recognition that fueled her motivation even more. The real challenge came when she applied for a scholarship to a prestigious science school far from home. Facing stiff competition and self-doubt Anika pushed herself to prepare rigorously staying disciplined and focused despite nervousness and long hours of preparation. When the results were announced she had not only won the scholarship but also received a special award for her innovative science project. Her success was not sudden or effortless it was the result of years of struggle consistent dedication and belief in her own potential. Saving money is also a habit that can help us in the future. This money can be used in times of need or for something important later. In the modern world, using technology wisely is a new good habit we must learn.
+
+---
+
+
+
+
 
 ### English @PSSSB @English
 ---
