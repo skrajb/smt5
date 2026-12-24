@@ -20,7 +20,7 @@ code: PHHC
 
 
 ### TEST PHHCS
-name: Punjab & Haryana High Court
+name: Special Test Series PHHC
 language: English
 mode: paragraph
 minutes: 10
